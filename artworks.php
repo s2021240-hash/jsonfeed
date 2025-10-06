@@ -30,7 +30,7 @@
 </head>
 <body>
 
-  <h1>🐱 Cat Artworks from the Art Institute of Chicago</h1>
+  <h1>Cat Artworks from the Art Institute of Chicago</h1>
 
   <?php
   // Step 1: API URL
